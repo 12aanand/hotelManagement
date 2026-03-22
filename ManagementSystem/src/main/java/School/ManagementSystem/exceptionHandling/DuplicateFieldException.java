@@ -1,8 +1,0 @@
-package School.ManagementSystem.exceptionHandling;
-
-public class DuplicateFieldException extends RuntimeException{
-
-    public DuplicateFieldException(String message){
-        super(message);
-    }
-}
